@@ -40,9 +40,9 @@ Step 7:
 
 Compare the original, opened, and closed images. Developed By
 
-Name: MOHANA K.V.S.L
+Name: Deepika V
 
-Register No: 212224240093
+Register No: 212224240030
 
 Program
 ```
